@@ -43,9 +43,9 @@
 <li>Environmental Education</li>
 </ul>
 <hr />
-<h2>SAR Venture Ecosystems</h2>
+<h2>Mul Biotech Farms Ecosystem</h2>
 <p>Ecosystem Architect</p>
-<p>SAR Venture Ecosystems functions as the umbrella architecture connecting commercial, nonprofit, environmental, climate, and digital-agriculture initiatives into a unified ecosystem.</p>
+<p>Mul Biotech Farms Ecosystem functions as the umbrella architecture connecting commercial, nonprofit, environmental, climate, and digital-agriculture initiatives into a unified ecosystem.</p>
 <hr />
 <h1>Professional Domains</h1>
 <p>Over time, his work has expanded across:</p>
@@ -92,6 +92,7 @@
 <li>Regenerative Agriculture</li>
 <li>Agroforestry</li>
 <li>Aquaponics</li>
+<li>Arboriculture</li>
 <li>Carbon Systems</li>
 <li>Environmental Intelligence</li>
 <li>Climate Monitoring</li>
@@ -233,4 +234,4 @@ Active Since | 2019
 <p><strong>Status:</strong> Active</p>
 <p><strong>Role:</strong> Founder &amp; Ecosystem Architect</p>
 
-<p><strong>Last Updated:</strong> June 2026</p>
+<p><strong>Last Updated:</strong> July 2026</p>
