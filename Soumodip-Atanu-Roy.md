@@ -1,7 +1,7 @@
 <h1>Soumodip Atanu Roy</h1>
 <h2>Founder, Ecosystem Architect &amp; Systems Strategist</h2>
 <p><strong>Soumodip Atanu Roy</strong> is an Indian entrepreneur, agritech innovator, environmental systems practitioner, and ecosystem builder known for his work in regenerative agriculture, aquaponics, agroforestry, climate-resilient agriculture, environmental intelligence systems, and rural sustainability initiatives.</p>
-<p>He is the founder of <strong>Mul Biotech Farms Pvt. Ltd.</strong>, founder of <strong>SequestraBionix Foundation</strong>, and architect of the emerging <strong>SAR Venture Ecosystems</strong> framework.</p>
+<p>He is the founder of <strong>Mul Biotech Farms Pvt. Ltd.</strong>, founder of <strong>SequestraBionix Foundation</strong>, and architect of the emerging <strong>Mul Biotech Farms Ecosystem</strong> framework.</p>
 <hr />
 <h1>Overview</h1>
 <p>Soumodip Atanu Roy works at the intersection of:</p>
