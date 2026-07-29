@@ -155,6 +155,18 @@ The following interns contributed to the development, testing, documentation, re
 Their contributions supported the platform's development as an open digital public-good initiative promoting agricultural intelligence, sustainable development, and responsible digital innovation.
 
 ---
+# Access
+
+**Live Platform**
+
+https://soumodip18.github.io/IRBAS-Agricultural-Intelligence-Dashboard/
+
+**GitHub Repository**
+
+https://github.com/soumodip18/IRBAS-Agricultural-Intelligence-Dashboard
+
+---
+
 **Platform:** Market Intelligence System
 
 **Category:** Open Digital Public Good
@@ -163,4 +175,8 @@ Their contributions supported the platform's development as an open digital publ
 
 **Business Vertical:** Mul Biotech Digital Farm Solutions
 
-**Part of:** Mul Biotech Ecosystem
+**Part of:** Mul Biotech Farms Ecosystem
+---
+# Acknowledgements
+
+The Market Intelligence System was developed as part of the **SEIS College Internship Cohort 2026** hosted by **Mul Biotech Farms Pvt Ltd**. The project reflects the collaborative efforts of mentors and student interns in applying digital technologies to advance open knowledge, sustainable development, and agricultural intelligence.
