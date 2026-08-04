@@ -234,4 +234,154 @@ Active Since | 2019
 <p><strong>Status:</strong> Active</p>
 <p><strong>Role:</strong> Founder &amp; Ecosystem Architect</p>
 
-<p><strong>Last Updated:</strong> July 2026</p>
+# Impact Tables
+
+> **Source:** Master Audit Workbook
+>
+> **Reporting Period:** Cumulative (up to July 2026)
+>
+> **Last Updated:** July 2026
+
+---
+
+# 1. Professional Impact
+
+| Indicator | Value |
+|-----------|------:|
+| Completed & Ongoing Projects | **15** |
+| Academic Research Projects | **2** |
+| Independent Field Experiments | **21** |
+| Field Research Duration | **~2,010 Days** |
+| Direct Beneficiaries | **698** |
+| Estimated Indirect Beneficiaries | **2,792** |
+| Organic News & Media Reach | **80,000+** |
+| Estimated Overall Impact | **81,396+** |
+
+---
+
+# 2. Digital Communication Impact
+
+| Indicator | Value |
+|-----------|------:|
+| Total Lifetime YouTube Views | **496,694** |
+| Total YouTube Watch Time | **1,388.8 Hours** |
+| Total Subscribers & Followers | **1,730** |
+| Active Digital Channels | **4** |
+| 90-Day Digital Reach | **9,297** |
+
+**Last Updated:** 05 June 2026
+
+---
+
+# 3. Platform-wise Digital Metrics
+
+| Platform | Reach / Views | Subscribers / Followers | Additional Metrics |
+|----------|--------------:|------------------------:|-------------------|
+| Mul Biotech Farms YouTube | **381,125 Views** | **1,300** | 1,100 Watch Hours · 7,700 Likes · 312 Shares |
+| The Aquatic Chapter YouTube | **115,569 Views** | **253** | 288.8 Watch Hours · 1,700 Likes · 129 Shares |
+| Facebook | **4,000 Reach (90 Days)** | **133** | Official Page |
+| Instagram | **1,184 Reach (90 Days)** | **44** | Official Profile |
+
+---
+
+# 4. Media & Public Visibility
+
+| Indicator | Value |
+|-----------|------:|
+| Organic Media & Press Mentions | **14** |
+| Media Type | Organic / PR |
+| Coverage | Online & Offline |
+
+---
+
+# 5. Geographic Reach
+
+## States
+
+| Region |
+|--------|
+| West Bengal |
+| Rajasthan |
+
+## Districts
+
+| District |
+|----------|
+| Hooghly |
+| Murshidabad |
+| Kalimpong |
+| South Dinajpur |
+| Jhunjhunu |
+| Chhattisgarh (Project Documentation & Field Activities) |
+
+---
+
+# 6. Research Impact
+
+| Indicator | Value |
+|-----------|------:|
+| Academic Research Projects | **2** |
+| Independent Field Experiments | **21** |
+| Living Laboratory Duration | **~2,010 Days** |
+| Experimental Domains | Aquaculture, Hydroponics, Aquaponics, Agroforestry, Climate-Smart Agriculture |
+
+---
+
+# 7. Knowledge Dissemination
+
+| Category | Status |
+|----------|--------|
+| Scientific Publications | Active |
+| Technical Articles | Active |
+| White Papers | Active |
+| Case Studies | Active |
+| Conference Presentations | Active |
+| Government Workshops | Active |
+| Technical Reports | Active |
+| GitHub Documentation | Active |
+| Public Science Communication | Active |
+
+---
+
+# 8. Institutional Engagement
+
+Professional engagement includes collaboration with:
+
+- Government Departments
+- Educational Institutions
+- Farmers & Agripreneurs
+- Research Communities
+- Environmental Organizations
+- Industries
+- International Sustainability Platforms
+
+---
+
+# 9. International Presence
+
+| Organization / Platform | Status |
+|-------------------------|--------|
+| International Telecommunication Union (ITU) | Participant |
+| WSIS Forum | Contributor |
+| WSIS+20 Process | Contributor |
+| Food and Agriculture Organization (FAO) | Community Member |
+| United Nations Global Marketplace (UNGM) | Registered Vendor |
+| World Economic Forum Ecosystem | Professional Engagement |
+| UNLEASH / DPurpose | Participant |
+
+---
+
+# 10. Ecosystem Footprint
+
+| Indicator | Value |
+|-----------|------:|
+| Total Documented Ecosystem Footprint | **102** |
+
+This footprint represents the documented ecosystem architecture, institutional assets, strategic frameworks, digital infrastructure, registrations, partnerships, and organizational components maintained within the Mul Biotech Farms Ecosystem.
+
+---
+
+**Data Source:** Master Audit Workbook  
+**Reporting Date:** July 2026
+
+
