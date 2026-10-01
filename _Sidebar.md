@@ -16,6 +16,9 @@
 * [[Turnkey Agroforestry]]
 * [[Incubation Requests]]
 
+### 🛍️ B2C Consumer Brands
+* [[Cupiel Perfume]]
+
 ### 📍 Field Deployments
 * [[Nasibpur Base Operations]]
 * [[Kalimpong District Progression]]
